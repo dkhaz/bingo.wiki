@@ -71,11 +71,11 @@ Apart from the machine dependency, the speed of the code depends on:
 
 # Frequently asked questions (FAQ)
 
-## Does the code involve any assumptions or approximations?
+### Does the code involve any assumptions or approximations?
 
 The code does not involve any assumptions or approximations and it can evaluate the scalar power spectrum and the bi-spectrum for any inflationary model involving the canonical scalar field. The code even allows several punctuations in inflation (where the first slow roll parameter becomes greater than unity) from where inflation can resume again.
 
-## I would like to compute the bi-spectrum for my own inflationary model (say, my_model). How can I do that?
+### I would like to compute the bi-spectrum for my own inflationary model (say, my_model). How can I do that?
 
  You will just need to follow the following four steps:
 
@@ -87,7 +87,7 @@ Step 3: Change the POTENTIAL_USED [i.e. V(φ)], POTENTIALPRIME [viz. dV(φ)/dφ]
 
 Step 4: In the Makefile, change, `model = my_model`. Then compile and run.
 
-## My model has more than four parameters. How can I add an extra parameter in the code?
+### My model has more than four parameters. How can I add an extra parameter in the code?
 In the specific model folder (say, my_model) define your extra parameters (say, PARAM_5) in the file theory_param.f90. In fnlparams.ini assign the value of the parameter (say, using param5). Finally, in driver.f90 map PARAM_5 to param5 using the following command:
 
 `param_5=Ini_Read_double('param5',0.0d0)`
@@ -135,7 +135,7 @@ The scalar bi-spectrum is evaluated in the equilateral configurations of wavenum
 
 It also includes calculations of the scalar power spectrum.
 
-### Disclaimer
+## Disclaimer
 
 The following routines, which have been used in BINGO, were not written by the authors:
 
